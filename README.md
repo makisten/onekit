@@ -6,7 +6,31 @@ AI가 작업 전에 짧은 실험 결과를 확인할 수 있도록 돕는 한�
 
 ## 설치
 
-Python 3.10 이상이 필요합니다. ZIP 압축을 풀고 install.py가 있는 폴더에서 사용할 명령 하나를 실행하세요. macOS, Linux에서는 환경에 따라 python3를 사용하세요.
+Python 3.10 이상이 필요합니다. 플러그인과 ZIP 중 한 방식만 선택하세요. 공식 스토어 등록 없이 Makisten의 공개 GitHub 저장소에서 직접 배포합니다.
+
+### 플러그인으로 연결
+
+Git과 해당 AI의 명령줄 도구가 설치돼 있으면 터미널에서 사용할 도구의 두 줄을 순서대로 실행하세요.
+
+**Codex**
+
+```sh
+codex plugin marketplace add makisten/onekit
+codex plugin add onekit@makisten-onekit
+```
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add makisten/onekit
+claude plugin install onekit@makisten-onekit
+```
+
+AI 도구를 다시 열고 새 대화에서 작업을 요청하세요. 제거는 해당 도구의 플러그인 관리 화면에서 할 수 있습니다.
+
+### ZIP으로 스킬만 설치
+
+ZIP 압축을 풀고 install.py가 있는 폴더에서 사용할 명령 하나를 실행하세요. macOS, Linux에서는 환경에 따라 python3를 사용하세요.
 
 | 사용 환경 | 설치 명령 | 설치 위치 |
 | --- | --- | --- |

@@ -1,0 +1,20 @@
+{
+  "name": "makisten-onekit",
+  "interface": {
+    "displayName": "Makisten · ONEKIT"
+  },
+  "plugins": [
+    {
+      "name": "onekit",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

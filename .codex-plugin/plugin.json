@@ -1,0 +1,10 @@
+{
+  "name": "onekit",
+  "version": "0.1.0",
+  "description": "FFmpeg와 Python CSV 작업에 앞서 합성 실험 결과와 적용 조건을 확인합니다.",
+  "skills": "./onekit/",
+  "interface": {
+    "displayName": "ONEKIT",
+    "shortDescription": "영상과 CSV 작업을 위한 무료 실험 조회"
+  }
+}

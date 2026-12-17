@@ -4,6 +4,16 @@ AI가 작업 전에 짧은 실험 결과를 확인할 수 있도록 돕는 한�
 
 [소개 및 설치 안내](https://makisten.github.io/onekit/) · [ZIP 내려받기](https://github.com/makisten/onekit/archive/refs/heads/main.zip) · [공개 문의](https://github.com/makisten/onekit/issues)
 
+## 일반 채팅에서 연결
+
+[AI별 연결 방법](https://makisten.github.io/onekit/#install)에서 ChatGPT, Claude, Gemini 또는 다른 도구를 선택하세요. 이 저장소의 전체 ZIP은 개발 도구용입니다.
+
+- ChatGPT는 웹의 플러그인 ZIP 추가 메뉴가 열려 있고 MCP 연결이 허용된 계정에서 [채팅용 플러그인](https://dzikhqbqrrkqssfftsqs.supabase.co/functions/v1/onekit/kits/onekit-chatgpt.zip)을 사용하세요. 권한이 없다면 [고정본 텍스트](https://dzikhqbqrrkqssfftsqs.supabase.co/functions/v1/onekit/kits/onekit.txt)를 프로젝트에 추가하세요.
+- Claude에서는 맞춤 커넥터에 아래 주소를 등록하세요. [파일형 스킬](https://dzikhqbqrrkqssfftsqs.supabase.co/functions/v1/onekit/kits/onekit-claude.zip)도 제공합니다.
+- Gemini 한국 사용자는 웹의 스킬 만들기에서 [SKILL.md](https://dzikhqbqrrkqssfftsqs.supabase.co/functions/v1/onekit/kits/SKILL.md)를 업로드하세요. 맞춤 앱 연동은 Google의 국가·언어·계정 조건이 적용됩니다.
+
+Streamable HTTP 원격 MCP 주소는 `https://dzikhqbqrrkqssfftsqs.supabase.co/functions/v1/onekit/mcp`입니다. 로그인 없이 조회 도구 한 개만 제공하며 입력은 실험 코드 한 개입니다. AI 도구에 따라 연결 메타데이터도 전송될 수 있습니다. 파일형 스킬과 텍스트는 실시간 동기화 없이 합성 실험 4종을 담은 고정본입니다. 새 채팅 연동에는 제보 기능이 없습니다.
+
 ## 설치
 
 Python 3.10 이상이 필요합니다. 플러그인과 ZIP 중 한 방식만 선택하세요. 공식 스토어 등록 없이 Makisten의 공개 GitHub 저장소에서 직접 배포합니다.

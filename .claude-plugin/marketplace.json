@@ -1,0 +1,21 @@
+{
+  "name": "makisten-onekit",
+  "metadata": {
+    "description": "영상과 CSV 작업을 위한 ONEKIT 무료 플러그인"
+  },
+  "owner": {
+    "name": "Makisten"
+  },
+  "plugins": [
+    {
+      "name": "onekit",
+      "source": "./onekit",
+      "description": "FFmpeg와 Python CSV 작업에 앞서 합성 실험 결과와 적용 조건을 확인합니다.",
+      "version": "0.1.0",
+      "strict": false,
+      "skills": [
+        "."
+      ]
+    }
+  ]
+}

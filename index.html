@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Codex와 Claude Code가 영상과 CSV 작업에 앞서 실험 결과와 적용 한계를 확인할 수 있는 무료 스킬">
+<meta name="color-scheme" content="light">
+<title>ONEKIT — 작업 전, 한 번 더 확인</title>
+<link rel="stylesheet" href="style.css">
+<header id="top"><div class="wrap">
+<a href="#top" class="brand" aria-label="ONEKIT 홈"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#f44320" fill-rule="evenodd" d="M8 1H31V24L24 31H1V8ZM10 9v13h13V9Z"/></svg>ONEKIT</a>
+<nav><a href="#how">작동 방식</a><a href="#install">설치 안내</a><a href="#privacy">데이터 보호</a></nav>
+<a class="repo" href="https://github.com/makisten/onekit">GitHub <span>↗</span></a>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro">
+<div class="label"><i></i> ONEKIT FREE <b>/</b> BETA</div>
+<h1>AI가 답하기 전에<br>한 번 더 확인<span>.</span></h1>
+<p>평소 쓰는 AI에 ONEKIT을 연결하세요.<br>영상과 CSV 작업에 앞서 실험 결과와 적용 조건을<br class="wide"> 함께 확인할 수 있습니다.</p>
+<div class="actions"><a href="#install" class="primary">무료로 설치하기 <span>↓</span></a><a class="plain" href="#how">예시 보기 <span>↘</span></a></div>
+<div class="tools">Codex <b>·</b> Claude Code <b>·</b> Python 3.10+</div>
+</div>
+<div class="art"><img src="layers.svg" alt="검증을 마친 실험을 나타내는 주황색 체크 레이어"></div>
+</section>
+<section id="how" class="row">
+<div><div class="label">01 &nbsp; / &nbsp; 작동 방식</div><h2>한 가지 문제에<br>필요한 근거만.</h2>
+<p>무료 베타는 합성 실험 4종을 지원합니다. 아래는 미리 작성한 예시입니다.</p></div>
+<div class="example"><div class="label"><i></i> CSV &nbsp; / &nbsp; PYTHON</div>
+<h3>“따옴표 속 쉼표 때문에 열이 더 생겨요.”</h3>
+<pre><code>1,<em>"red,green"</em>,3</code></pre>
+<p>단순히 쉼표로 나누면 4개가 됩니다. Python 3.10.11에서 <code>csv.reader</code>를 사용해 3개 열과 두 번째 값 <code>red,green</code>을 확인했습니다.</p>
+<small>합성 실험 &nbsp;·&nbsp; 기본 CSV 형식에 한정 &nbsp;·&nbsp; 실제 파일은 별도 검증</small></div>
+</section>
+<section class="row" id="install">
+<div><div class="label">02 &nbsp; / &nbsp; 설치 안내</div><h2>한 번 설치하고,<br>익숙한 대화창에서.</h2><p>별도 앱이나 ONEKIT 회원가입이 필요 없습니다.</p>
+<a class="primary" href="https://github.com/makisten/onekit/archive/refs/heads/main.zip">ZIP 내려받기 <span>↓</span></a></div>
+<div class="steps">
+<h3>1. ZIP 파일을 풀어 주세요.</h3><p>Python 3.10 이상이 필요합니다. 압축을 푼 뒤 install.py가 있는 폴더에서 터미널을 여세요.</p>
+<h3>2. 사용할 도구의 명령 하나를 실행하세요.</h3>
+<div class="commands"><p>Codex <code>python install.py codex</code></p><p>Claude Code <code>python install.py claude</code></p></div>
+<p>환경에 따라 python 대신 python3를 사용하세요.</p>
+<h3>3. 새 대화에서 작업을 요청하세요.</h3><p>예를 들어 “FFmpeg로 음원 끝에 무음을 붙여 줘”라고 해 보세요. 자동 선택은 AI 설정에 따라 달라집니다. 직접 부를 때는 <code>$onekit</code> 또는 <code>/onekit</code>을 사용하세요.</p>
+<a class="plain" href="https://github.com/makisten/onekit#설치">업데이트와 삭제 방법 ↗</a>
+</div></section>
+<section class="row" id="privacy"><div><div class="label">03 &nbsp; / &nbsp; 데이터 보호</div><h2>공유는 선택입니다.</h2><p>설치와 조회만으로 제보가 접수되지 않습니다.</p></div>
+<div>
+<details open><summary>조회할 때 어떤 정보를 보내나요?</summary><p>스킬은 정해진 실험 코드 하나를 보냅니다. 질문 원문이나 파일은 첨부하지 않습니다. 호출량 제한에는 접속 주소를 분 단위로 바꿔 해시한 값을 사용합니다. 호스팅 서비스의 접속 로그가 별도로 남을 수 있습니다.</p></details>
+<details><summary>제보한 내용은 어떻게 관리하나요?</summary><p>AI가 작성한 목표, 환경, 시도, 확인 결과, 적용 한계를 직접 검토하고 해당 요약 전송에 동의하면 서울 서버에 접수합니다. 운영자가 비공개로 검토하며 자동 공개하거나 학습시키지 않습니다. 개인 정보, 비밀값, 고객·업무 자료를 보내지 마세요.</p></details>
+<details><summary>공유한 요약을 지울 수 있나요?</summary><p>원래 기기의 AI에 접수번호와 함께 철회를 요청하세요. 기기에 보관된 철회용 파일이 필요합니다. 접수 DB는 30일이 지난 자료를 5분마다 삭제하도록 설정했습니다. 호스팅 로그와 백업 보관은 별도입니다.</p></details>
+<a class="plain" href="https://github.com/makisten/onekit#데이터-처리">데이터 처리 안내 ↗</a>
+</div></section>
+</main>
+<footer class="wrap"><strong>ONEKIT</strong><span>by Makisten</span><a href="https://github.com/makisten/onekit/issues">공개 문의 ↗</a><a href="#top">맨 위로 ↑</a></footer>
+</html>

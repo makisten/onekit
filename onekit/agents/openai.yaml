@@ -1,0 +1,4 @@
+interface:
+  display_name: "ONEKIT"
+  short_description: "영상과 CSV 작업 전에 합성 실험의 결과와 적용 조건을 확인합니다"
+  default_prompt: "Use $onekit to check whether a verified lab result applies to this task."
